@@ -68,3 +68,29 @@
         font-size: x-small;
     }
 }
+.irancell-menu {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 20px;
+    border-radius: 15px;
+    &:hover {
+        cursor: pointer;
+    }
+  .menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+   }
+   .menu-item i {
+    margin-bottom: 10px;
+ }
+    }
+    @media (max-width: 768px) {
+        .irancell-menu {
+            flex-direction: row-reverse;
+            text-align: center;
+            align-items: center;
+        }
+    }
