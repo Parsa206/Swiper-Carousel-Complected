@@ -94,3 +94,22 @@
             align-items: center;
         }
     }
+    .swiper {
+        width: 100%;
+        height: 500px;
+    }
+    .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-style: 30px;
+        color: #fff;
+        background: #747474;
+    }
+    .swiper-pagination {
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+        width: auto !important;
+    }
+      
