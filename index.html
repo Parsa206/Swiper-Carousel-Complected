@@ -131,35 +131,47 @@
     <span>تماس با ما  ></span>
   </div>
 </div>
-<!-- Slider main container -->
-<div class="swiper">
-  <!-- Additional required wrapper -->
-  <div class="swiper-wrapper">
-    <!-- Slides -->
-    <div class="swiper-slide">
-      <img src="./" alt="" srcset="">
+<div class="swiperwrapper">
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./Pictures/fw1.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw2.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw3.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw4.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw5.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw6.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw7.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw8.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
+      <div class="swiper-slide"><img src="./Pictures/fw9.png" alt="..."><h3>حراج شماره رند</h3><h5>برای تست</h5><button type="button">خرید</button></div>
     </div>
-    <div class="swiper-slide">
-      <img src="./" alt="" srcset="">
-    </div>
-    <div class="swiper-slide">
-      <img src="./" alt="" srcset="">
-    </div>
-    ...
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
   </div>
-  <!-- If we need pagination -->
-  <div class="swiper-pagination"></div>
-
-  <!-- If we need navigation buttons -->
-  <div class="swiper-button-prev"></div>
-  <div class="swiper-button-next"></div>
-
-  <!-- If we need scrollbar -->
-  <div class="swiper-scrollbar"></div>
 </div>
-</script>
   </section>
   <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
   <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper('.swiper', {
+      slidesPerView: 3,
+      direction: getDirection(),
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      on: {
+        resize: function () {
+          swiper.changeDirection(getDirection());
+        },
+      },
+    });
+
+    function getDirection() {
+      var windowWidth = window.innerWidth;
+      var direction = window.innerWidth <= 760 ? 'vertical' : 'horizontal';
+
+      return direction;
+    }
+  </script>
 </body>
 </html>
